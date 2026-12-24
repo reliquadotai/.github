@@ -9,7 +9,8 @@ specific.
 | Change | Repository |
 | --- | --- |
 | Subnet 81 protocol, miner, validator, training, or documentation | [`reliquary`](https://github.com/reliquadotai/reliquary) |
-| Fleet monitoring application or packaging | [`reliquary-fleet`](https://github.com/reliquadotai/reliquary-fleet) |
+| API contracts and client libraries | [`reliquary-api`](https://github.com/reliquadotai/reliquary-api) |
+| MCP server for agents | [`reliquary-mcp`](https://github.com/reliquadotai/reliquary-mcp) |
 | Organization profile or shared community files | [`.github`](https://github.com/reliquadotai/.github) |
 | Earlier Ledger, Forge, or shared-protocol experiments | The corresponding historical repository |
 
