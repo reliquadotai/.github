@@ -9,17 +9,18 @@ infrastructure details.
 
 - [Live network dashboard](https://www.reliqua.ai/dashboard)
 - [Network status](https://www.reliqua.ai/status)
-- [Protocol concepts](https://github.com/reliquadotai/reliquary/blob/main/docs/concepts.md)
-- [Miner guide](https://github.com/reliquadotai/reliquary/blob/main/docs/mining.md)
+- [App documentation](https://app.reliqua.ai/docs)
+- [How the subnet works](https://github.com/reliquadotai/reliquary/blob/main/ARCHITECTURE.md)
+- [Miner guide](https://github.com/reliquadotai/reliquary/blob/main/docs/mining-tinker.md)
 - [Validator guide](https://github.com/reliquadotai/reliquary/blob/main/docs/validating.md)
-- [Fleet documentation](https://github.com/reliquadotai/reliquary-fleet#readme)
 
 ## Where to ask
 
 | Request | Destination |
 | --- | --- |
 | Protocol bug or documentation defect | [`reliquary` issues](https://github.com/reliquadotai/reliquary/issues) |
-| Fleet installation, monitoring, or release issue | [`reliquary-fleet` issues](https://github.com/reliquadotai/reliquary-fleet/issues) |
+| Client library or API contract issue | [`reliquary-api` issues](https://github.com/reliquadotai/reliquary-api/issues) |
+| MCP server issue | [`reliquary-mcp` issues](https://github.com/reliquadotai/reliquary-mcp/issues) |
 | Organization profile or shared template issue | [`.github` issues](https://github.com/reliquadotai/.github/issues) |
 | Research or protocol experiment | [Research proposal](https://github.com/reliquadotai/.github/issues/new?template=research_proposal.yml) |
 | Security vulnerability | Follow [SECURITY.md](SECURITY.md); do not open a detailed public issue |

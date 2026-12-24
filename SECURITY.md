@@ -11,7 +11,10 @@ Security fixes are prioritized for:
 - the current default branch of
   [`reliquadotai/reliquary`](https://github.com/reliquadotai/reliquary);
 - the latest published release of
-  [`reliquadotai/reliquary-fleet`](https://github.com/reliquadotai/reliquary-fleet);
+  [`reliquadotai/reliquary-api`](https://github.com/reliquadotai/reliquary-api) and
+  [`reliquadotai/reliquary-mcp`](https://github.com/reliquadotai/reliquary-mcp);
+- the app and its API at [`app.reliqua.ai`](https://app.reliqua.ai/) and
+  `api.reliqua.ai`;
 - the public website and proof surfaces at
   [`reliqua.ai`](https://www.reliqua.ai/).
 
@@ -59,8 +62,3 @@ agree on disclosure timing with the reporter. Public credit is offered when
 requested and safe. Duplicate reports, automated scan output without a
 demonstrated impact, and reports outside the supported scope may receive a
 shorter response.
-
-Public security design notes and incident reports live in the canonical
-repository's
-[`docs/security`](https://github.com/reliquadotai/reliquary/tree/main/docs/security)
-directory.

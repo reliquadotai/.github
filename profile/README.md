@@ -1,99 +1,73 @@
 <p align="center">
-  <img
-    src="./assets/reliquary-hero.svg"
-    alt="Reliquary — find the signal, prove it, train"
-    width="100%"
-  />
+  <a href="https://www.reliqua.ai">
+    <img
+      src="./assets/reliquary-hero.svg"
+      alt="Reliquary, the open engine for specialist models"
+      width="100%"
+    />
+  </a>
+</p>
+
+<h1 align="center">Train specialists in the open. Beat the frontier.</h1>
+
+<p align="center">
+  Frontier-scale reinforcement learning on the world's GPUs, built on Bittensor subnet 81.
 </p>
 
 <p align="center">
-  <strong>Decentralized GRPO training on Bittensor's Finney network, Subnet 81.</strong>
-</p>
-
-<p align="center">
-  <a href="https://www.reliqua.ai/dashboard">Live network</a>
+  <a href="https://app.reliqua.ai">Open the app</a>
   ·
-  <a href="https://github.com/reliquadotai/reliquary/blob/main/docs/mining.md">Run a miner</a>
-  ·
-  <a href="https://github.com/reliquadotai/reliquary/blob/main/docs/concepts.md">Protocol</a>
+  <a href="https://app.reliqua.ai/docs">Docs</a>
   ·
   <a href="https://www.reliqua.ai/research">Research</a>
+  ·
+  <a href="https://huggingface.co/ReliquaryForge">Models</a>
+  ·
+  <a href="https://github.com/reliquadotai/reliquary/blob/main/docs/mining-tinker.md">Bring a GPU</a>
 </p>
 
-Reliquary turns independent GPU operators into a verifiable training market.
-Miners search for prompts at a model's learning frontier, the validator
-recomputes the evidence, and healthy selected groups can contribute to the next
-checkpoint.
+A small open model, trained with enough reinforcement learning on one task, can beat a much larger one on it.
+Reliquary supplies that training. The work runs on GPUs all over the world, miners compete on price, and only work
+that checks out gets paid.
 
-## Find the signal. Prove it. Train
+## What you can do
 
-<p align="center">
-  <img
-    src="./assets/protocol-loop.svg"
-    alt="Reliquary protocol loop: miners find frontier prompts, the validator verifies rollout evidence, and healthy selected groups train the next checkpoint"
-    width="100%"
-  />
-</p>
-
-1. **Find** — miners compete to locate useful training signal before compute is
-   committed.
-2. **Prove** — selected candidates pass deterministic verification and
-   validator-authoritative reward checks.
-3. **Train** — clean, complete windows become eligible for GRPO; archives and
-   checkpoint claims remain inspectable.
-
-## Inspect production
-
-| Surface | What it shows |
+| | |
 | --- | --- |
-| [Live dashboard](https://www.reliqua.ai/dashboard) | Current windows, selection, rewards, and training health |
-| [Proof explorer](https://www.reliqua.ai/explorer) | Public window records and validator provenance |
-| [Network status](https://www.reliqua.ai/status) | Availability and data freshness |
-| [Canonical source](https://github.com/reliquadotai/reliquary) | The deployed protocol and its current contract |
+| **Batch** | Generate data for your task from an open model |
+| **Evaluations** | Measure a model on public benchmarks or on your own tasks |
+| **Training** | Reinforcement learning on your task, delivered as a LoRA you can use in batches and evaluations |
 
-Live values belong on live surfaces. This profile intentionally does not freeze
-changing counts, checkpoints, or projections into marketing copy.
+The [app](https://app.reliqua.ai) lists the open models and quotes a price before anything runs.
+[Agents and scripts](https://app.reliqua.ai/developers) can do the same through the API, the client libraries or the
+MCP server.
 
-## Build and operate
+## Bring a GPU, or check the work
 
-- [Mine on Subnet 81](https://github.com/reliquadotai/reliquary/blob/main/docs/mining.md)
+- [Mine on subnet 81](https://github.com/reliquadotai/reliquary/blob/main/docs/mining-tinker.md)
 - [Run a validator](https://github.com/reliquadotai/reliquary/blob/main/docs/validating.md)
-- [Understand the mechanism](https://github.com/reliquadotai/reliquary/blob/main/docs/concepts.md)
-- [Operate a private-by-default miner fleet](https://github.com/reliquadotai/reliquary-fleet)
+- [How the subnet works](https://github.com/reliquadotai/reliquary/blob/main/ARCHITECTURE.md)
+- [Live network dashboard](https://www.reliqua.ai/dashboard) and [status](https://www.reliqua.ai/status)
+
+Changing figures belong on those live pages, not in this profile.
 
 ## Repositories
 
-### Production
-
 | Repository | Role |
 | --- | --- |
-| [`reliquary`](https://github.com/reliquadotai/reliquary) | Canonical Subnet 81 protocol: mining, verification, selection, training, archives, and checkpoint publication |
-| [`reliquary-fleet`](https://github.com/reliquadotai/reliquary-fleet) | Released, private-by-default operations dashboard for miner fleets |
+| [`reliquary`](https://github.com/reliquadotai/reliquary) | The subnet: markets, miner, audits and payouts |
+| [`reliquary-api`](https://github.com/reliquadotai/reliquary-api) | API contracts and client libraries |
+| [`reliquary-mcp`](https://github.com/reliquadotai/reliquary-mcp) | MCP server for agents |
+| [`reliquary-environments`](https://github.com/reliquadotai/reliquary-environments) | Environments for agentic training and evaluation |
+| [`reliquary-sandbox`](https://github.com/reliquadotai/reliquary-sandbox), [`reliquary-sandbox-client`](https://github.com/reliquadotai/reliquary-sandbox-client) | Signed sandboxes for agentic episodes, and their public client |
+| [`miles`](https://github.com/reliquadotai/miles) | Our copy of the Miles training library |
 
-### Reference and history
-
-These repositories preserve earlier experiments and reusable primitives. They
-are not the production Subnet 81 implementation.
-
-| Repository | Scope |
-| --- | --- |
-| [`reliquary-ledger`](https://github.com/reliquadotai/reliquary-ledger) | Historical proof-carrying inference and validator-mesh testnet |
-| [`reliquary-forge`](https://github.com/reliquadotai/reliquary-forge) | Historical trainer-quorum and policy-delta exploration |
-| [`reliquary-protocol`](https://github.com/reliquadotai/reliquary-protocol) | Standalone reference for shared protocol primitives |
-
-## Research with receipts
-
-[Reliquary Research](https://www.reliqua.ai/research) separates measured
-evidence, deployed behavior, and proposed mechanisms. An experiment does not
-affect production ranking, rewards, or training until the canonical source and
-deployment state say it does.
+[`reliquary-ledger`](https://github.com/reliquadotai/reliquary-ledger),
+[`reliquary-forge`](https://github.com/reliquadotai/reliquary-forge) and
+[`reliquary-protocol`](https://github.com/reliquadotai/reliquary-protocol) are retired research, kept for reference.
 
 ## Work with us
 
 - [Contributing](https://github.com/reliquadotai/.github/blob/main/CONTRIBUTING.md)
 - [Security policy](https://github.com/reliquadotai/.github/blob/main/SECURITY.md)
 - [Support and issue routing](https://github.com/reliquadotai/.github/blob/main/SUPPORT.md)
-
----
-
-`finney · subnet 81 · inference → evidence → weights`

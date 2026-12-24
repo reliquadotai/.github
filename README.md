@@ -17,9 +17,9 @@ provides shared contribution defaults for Reliquary repositories.
   forms
 
 Production protocol changes belong in
-[`reliquadotai/reliquary`](https://github.com/reliquadotai/reliquary).
-Operator-dashboard changes belong in
-[`reliquadotai/reliquary-fleet`](https://github.com/reliquadotai/reliquary-fleet).
+[`reliquadotai/reliquary`](https://github.com/reliquadotai/reliquary). Changes to
+the API contracts and client libraries belong in
+[`reliquadotai/reliquary-api`](https://github.com/reliquadotai/reliquary-api).
 
 ## Editing the public profile
 
